@@ -1,0 +1,50 @@
+{
+  "name": "flipkart-seller-sdk",
+  "version": "1.0.1",
+  "description": "Official Node.js SDK for the Flipkart Seller Marketplace API v3.0 — Manage listings, orders, shipments, returns, and more.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "flipkart",
+    "seller",
+    "marketplace",
+    "api",
+    "sdk",
+    "ecommerce",
+    "india",
+    "orders",
+    "listings",
+    "shipments",
+    "returns"
+  ],
+  "author": "Nikhil Charan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
