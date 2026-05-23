@@ -1,7 +1,7 @@
 {
   "name": "flipkart-seller-sdk",
   "version": "1.0.1",
-  "description": "Official Node.js SDK for the Flipkart Seller Marketplace API v3.0 — Manage listings, orders, shipments, returns, and more.",
+  "description": "Node.js SDK for the Flipkart Seller Marketplace API v3.0 — Manage listings, orders, shipments, returns, and more.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",
